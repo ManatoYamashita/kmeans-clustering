@@ -17,7 +17,7 @@
     "kmeans-js": "^0.1.2",
     "lucide-react": "^0.454.0",
     "next": "15.5.29",
-    "papaparse": "^5.4.1",
+    "papaparse": "^5.7.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "tailwind-merge": "^2.5.4",
